@@ -184,6 +184,12 @@ Repositories below are sorted strictly by **GitHub Stars_Count (Descending)**. B
 
 ### 4. 🧪 Testing & Mocking Frameworks
 
+* **[Hercules](https://github.com/test-zeus-ai/testzeus-hercules)** [![Stars](https://img.shields.io/github/stars/test-zeus-ai/testzeus-hercules?style=social)](https://github.com/test-zeus-ai/testzeus-hercules/stargazers)  
+  🏆 **1,268 Stars**  
+  - **Open-source AI QA agent** that tests Salesforce orgs like any web app, in a real browser, from plain-language steps.  
+  - Explores the org on its own, reports only bugs it can reproduce, and exports passing runs as plain Playwright or pytest code for CI.  
+  - **Best for:** UI regression and exploratory testing of Lightning orgs without hand-written selectors.
+
 * **[fflib-apex-mocks](https://github.com/financialforcedev/fflib-apex-mocks)** [![Stars](https://img.shields.io/github/stars/financialforcedev/fflib-apex-mocks?style=social)](https://github.com/financialforcedev/fflib-apex-mocks/stargazers)  
   🏆 **462 Stars**  
   - **Apex stubbing and mocking framework** based on Java's Mockito.  
